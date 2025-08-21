@@ -11,7 +11,7 @@ A web application that allows users to search for countries, view detailed infor
 
 ## Technologies Used
 
-- React (or your frontend framework)
+- Javascript
 - REST Countries API
 - CSS/Styled Components
 
